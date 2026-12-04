@@ -1,0 +1,6 @@
+{
+  "name": "SAAD — Асем | Отандық өнімдер дүкені",
+  "description": "Персональная страница партнёра Асем и интернет-магазин казахстанского бренда SAAD с личным кабинетом и системой лояльности.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
